@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — The ASCII Roguelike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>WHEN THE MOUNTAIN CALLS</h1>
+  <div class="subtitle">an ASCII roguelike of nine regions — gear decides, death ends the run</div>
+  <div id="phase"></div>
+</header>
+<main>
+  <section class="map-wrap">
+    <pre id="map" aria-label="ASCII map of the mountain pass"></pre>
+    <div class="legend">
+      <b>@</b> you &nbsp; <b>&lt;</b> exit home &nbsp; <b>O/X/B</b> quest goal &nbsp;
+      <b>?</b> clue-stone &nbsp; <b>c r l f s w a !</b> gear &nbsp; <b>w t i k g h</b> creatures<br>
+      <b>~</b> ice (crampons) &nbsp; <b>%</b> cliff gate (rope) &nbsp; <b>&amp;</b> bramble (flint) &nbsp;
+      <b>=</b> curse-mist (salt) &nbsp; <b>*</b> cold wind (cloak) &nbsp; <b>T</b> fallen pine (axe) &nbsp;
+      <b>A</b> avalanche &nbsp; <b>^ #</b> rock
+    </div>
+  </section>
+  <aside class="panel">
+    <div id="seed" class="seed"></div>
+    <div id="region" class="region"></div>
+    <div id="progress" class="progress"></div>
+    <div id="quest" class="quest"></div>
+    <div id="clue" class="clue"></div>
+    <div id="vitals" class="vitals"></div>
+    <h2>GEAR CARRIED — it gates the danger</h2>
+    <div id="gear"></div>
+    <div id="encounter" class="encounter"></div>
+    <div class="controls">
+      <b>Keys:</b> WASD / arrows move (one turn each) · bump a creature to fight ·
+      1–4 choose in an encounter · E eat ration · R retry seed · N new seed
+    </div>
+  </aside>
+</main>
+<footer>
+  Credits: original ASCII art, map, creatures and code by the agent — no external
+  art packs, fonts or libraries; drawn entirely with text glyphs and CSS.
+  One @, nine regions, one quest per seed, and the pass changes on the way back.
+</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* style.css — the look: a dark slate pass, meaning-coloured ASCII, and panels
+   set large enough to read when a screenshot is shrunk. The return leg shifts
+   the whole palette colder and redder: the mountain has answered. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 8px 12px; background: #10151d; color: #e8e2d0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+body.return { background: #1a1216; }
+header { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: 27px; letter-spacing: 3px; color: #f2c14e; }
+.subtitle { font-style: italic; color: #b9c4d4; font-size: 16px; }
+#phase { margin-left: auto; font-weight: bold; color: #8fd3ff; font-size: 16px; }
+body.return #phase { color: #ff9d7a; }
+main { display: flex; gap: 14px; margin-top: 8px; align-items: flex-start; }
+.map-wrap { flex: 0 0 auto; }
+#map {
+  margin: 0; padding: 8px 10px; background: #0a0e14; border: 2px solid #3a465c;
+  border-radius: 8px; font-family: 'DejaVu Sans Mono', Consolas, monospace;
+  font-size: 19.5px; line-height: 1.16; letter-spacing: 0.5px;
+}
+.legend { margin-top: 6px; font-size: 13.5px; color: #b9c4d4; line-height: 1.45; }
+.legend b { color: #f2c14e; font-family: 'DejaVu Sans Mono', monospace; }
+.panel {
+  flex: 1 1 auto; min-width: 340px; background: #161e2a; border: 2px solid #3a465c;
+  border-radius: 8px; padding: 8px 12px; font-size: 14.5px; line-height: 1.34;
+}
+body.return .panel { background: #22161c; }
+.seed { font-family: 'DejaVu Sans Mono', monospace; color: #8fd3ff; font-size: 15px; }
+.region { font-size: 21px; font-weight: bold; color: #fff; }
+.progress { font-family: 'DejaVu Sans Mono', monospace; font-size: 14.5px; color: #8fd3ff; }
+.quest { font-size: 17px; font-weight: bold; color: #f2c14e; margin: 4px 0; }
+.clue { background: #0f2a1e; border-left: 4px solid #4ec97e; padding: 6px 9px; border-radius: 4px; }
+body.return .clue { background: #2a1410; border-left-color: #ff9d7a; }
+.vitals { font-family: 'DejaVu Sans Mono', monospace; margin: 8px 0 2px; color: #ffd9a0; font-size: 15px; }
+h2 { font-size: 15px; letter-spacing: 1px; margin: 10px 0 4px; color: #8fd3ff; }
+.gear-row b { color: #7ee2a0; font-family: 'DejaVu Sans Mono', monospace; }
+.dim { color: #93a3b8; }
+.encounter {
+  margin-top: 10px; background: #0a0e14; border: 2px solid #7a4a2b;
+  border-radius: 8px; padding: 8px 11px; min-height: 128px;
+}
+.enc-title { font-size: 18px; font-weight: bold; color: #ff9d7a; }
+.intent { font-weight: bold; color: #ffd9a0; }
+.opt { margin: 3px 0; }
+.opt b { color: #8fd3ff; }
+.opt.disabled { opacity: 0.45; }
+.outcome { font-size: 20px; font-weight: bold; }
+.outcome.won { color: #7ee2a0; }
+.outcome.dead { color: #ff6b6b; }
+.controls { margin-top: 9px; font-size: 14px; color: #b9c4d4; }
+footer { margin-top: 8px; font-size: 13.5px; color: #93a3b8; font-style: italic; }
+
+/* map glyph colours: hazards warn, gear glints, the goal burns gold */
+#map span { color: #5d6b80; }
+#map .here { filter: brightness(1.35); }
+#map .peak { color: #aab8cc; } #map .wall { color: #77879e; }
+#map .floor { color: #44536a; } #map .mist { color: #6f8f7a; }
+#map .ember { color: #c97a3a; } #map .ice { color: #7fd4ff; }
+#map .gate { color: #f2c14e; font-weight: bold; }
+#map .bramble { color: #4ec97e; } #map .curse { color: #c792ff; }
+#map .wind { color: #dfe9ff; } #map .pine { color: #3f9e5f; }
+#map .avalanche { color: #ffffff; font-weight: bold; background: #5a2b2b; }
+#map .exit { color: #7ee2a0; font-weight: bold; }
+#map .goal { color: #ffd700; font-weight: bold; background: #4a3800; }
+#map .clue { color: #4ec97e; font-weight: bold; }
+#map .item { color: #7ee2a0; font-weight: bold; background: #12351f; }
+#map .foe { color: #ff6b6b; font-weight: bold; }
+#map .boss { color: #ff3b3b; font-weight: bold; background: #4a0000; }
+#map .hero { color: #ffffff; font-weight: bold; background: #8a5a00; }
+#map .darkness { color: #0a0e14; }
